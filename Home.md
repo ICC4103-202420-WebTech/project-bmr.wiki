@@ -3,7 +3,7 @@
 Welcome to the project-bmr wiki!
 
 ## Team Members
-- Martin Basilio    
+- Martin Espinoza    
 - Raimundo Oelckers
 - Beatrice Valdes
 

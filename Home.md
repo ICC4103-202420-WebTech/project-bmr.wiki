@@ -9,4 +9,4 @@ Welcome to the project-bmr wiki!
 
 | Page     | 
 | -------- | 
-| Relational Diagram  |
+| [Relational Diagram](https://github.com/ICC4103-202420-WebTech/project-bmr/wiki/Relational-Diagram)  |
